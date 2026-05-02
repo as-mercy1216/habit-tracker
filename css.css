@@ -1,0 +1,114 @@
+/* ========== COMMON ========== */
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(#ff6b6b, #ffd1d1);
+}
+
+/* inputs */
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: none;
+  border-bottom: 1px solid #c2185b;
+  outline: none;
+}
+
+input:hover, select:hover {
+  background: #ffe3ec;
+  transition: 0.3s;
+}
+
+/* buttons */
+button {
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+}
+
+/* ========== PAGE 1 : PERSONAL INFO ========== */
+.form-box {
+  background: #fff;
+  padding: 25px;
+  width: 320px;
+  border-radius: 10px;
+}
+
+.form-box h2 {
+  text-align: center;
+  color: #c2185b;
+  font-family: "Georgia", serif;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  color: #c2185b;
+  font-weight: 600;
+}
+
+label:hover {
+  color: #ff2f6d;
+}
+
+.form-box button {
+  width: 100%;
+  margin-top: 15px;
+  background: #ff4f8b;
+}
+
+.form-box button:hover {
+  background: #ff2f6d;
+}
+
+/* ========== PAGE 2 : HABIT TRACKER ========== */
+.page2-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 60px;
+}
+
+.main-title {
+  font-size: 42px;
+  color: #4b0c0c;
+  margin-bottom: 10px;
+  font-family: "Georgia", serif;
+}
+
+.sub-title {
+  font-size: 22px;
+  color: #6b1b1b;
+  margin-bottom: 40px;
+}
+
+.app-box {
+  background: #e94b4b;
+  padding: 25px;
+  border-radius: 12px;
+  display: flex;
+  gap: 10px;
+}
+
+.app-box input {
+  width: 250px;
+  border-radius: 6px;
+}
+
+.app-box button {
+  background: #ffb3b3;
+  border-radius: 6px;
+}
+
+.app-box button:hover {
+  background: #ffcaca;
+}.page1-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
